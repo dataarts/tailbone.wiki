@@ -6,6 +6,7 @@ https://github.com/lepture/python-livereload
 
 https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei?hl=en
 
+```python
     #!/usr/bin/env python
 
     # Guardfile
@@ -29,3 +30,4 @@ https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkigh
     recursive_watch("app", r".*")
     recursive_watch("app", r".*\.scss$", shell('sass --compass --update', 'app'))
     recursive_watch("tailbone/tailbone", r".*\.(py|yaml|html|js|json)")
+```
