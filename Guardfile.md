@@ -3,7 +3,7 @@ install livereload
 https://github.com/lepture/python-livereload
 https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei?hl=en
 
-`
+`python
 #!/usr/bin/env python
 
 # Guardfile
