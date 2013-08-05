@@ -1,6 +1,6 @@
 Example Guardfile
 
-install livereload
+Install livereload
 
 https://github.com/lepture/python-livereload
 
