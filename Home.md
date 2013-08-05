@@ -1,1 +1,1 @@
-[Guardfile](Guardfile) - watches for changes and automatically reloads your browser.
+[Guardfile](wiki/Guardfile) - watches for changes and automatically reloads your browser.
