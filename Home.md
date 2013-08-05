@@ -1,1 +1,1 @@
-Welcome to the tailbone wiki!
+[Guardfile](Guardfile) - watches for changes and automatically reloads your browser.
