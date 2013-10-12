@@ -27,7 +27,7 @@ The associated javascript library works with the mesh backend, here is a short t
 
 First include `<script src="/tailbone.js"></script>`. This will include any javascript that the tailbone library needs based on the modules you have imported.
 
-Now the following code should work
+Now the following code should work, note every the mesh, mesh.peers, and an individual peer (in peers or mesh.self) all have the same api of `bind("eventname", functioncallback)`, `unbind("eventname", optional_function)`, and `trigger("eventname", arg1, arg2, argn)`.
 
 ```javascript
 tailbone.Mesh.options.useWebRTC = false; // makes it not try and upgrade to experimental WebRTC connection
