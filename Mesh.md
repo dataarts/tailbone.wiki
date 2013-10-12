@@ -29,6 +29,8 @@ First include `<script src="/tailbone.js"></script>`. This will include any java
 
 Now the following code should work, note every the mesh, mesh.peers, and an individual peer (in peers or mesh.self) all have the same api of `bind("eventname", functioncallback)`, `unbind("eventname", optional_function)`, and `trigger("eventname", arg1, arg2, argn)`.
 
+Check out the QUnit test for some usage examples: https://github.com/dataarts/tailbone/blob/master/tailbone/test/mesh.html
+
 ```javascript
 tailbone.Mesh.options.useWebRTC = false; // makes it not try and upgrade to experimental WebRTC connection
 var mesh1 = new tailbone.Mesh();
