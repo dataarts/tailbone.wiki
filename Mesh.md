@@ -57,4 +57,10 @@ Ok so there is a little extra step you have to do for deployment at the moment. 
 
 After that just run `tailbone deploy master` or whatever your version is and go to `/api/mesh`. The first time you run this it will provide an error because it hasn't set up a compute engine instance. Give it a few minutes and keep an eye on cloud.google.com/console and refresh later. It should now show up with a shiny websocket url and you are good to go.
 
+# How does it work?
+
+So what is happening is that you make request /api/mesh/{roomname}. If you don't specify a room name it makes one for you. Then it looks to see if that room is already associated with the ip of a compute engine instance if it is it sends you there to join your room, otherwise it creates one. It uses the task queue api provided by app engine to regularly check the status and the usage statistics of all of the compute engine instances or to see if one goes down. It regularly calculates the load of the instances and if more or less instances are needed it shuts them down or adds more. The room creation is specific to mesh, if you just need a loadbalanced set of instances doing the same thing check out `tailbone/customce` where you can define your own startup script in `appengine_config.py` and run some different arbitrary code like a video encoder with ffmpeg for example.
+
+
+
 Enjoy!
