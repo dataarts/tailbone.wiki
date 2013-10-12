@@ -30,6 +30,7 @@ First include `<script src="/tailbone.js"></script>`. This will include any java
 Now the following code should work
 
 ```javascript
+tailbone.Mesh.options.useWebRTC = false; // makes it not try and upgrade to experimental WebRTC connection
 var mesh1 = new tailbone.Mesh();
 var mesh2;
 mesh1.bind('connect', function() {
