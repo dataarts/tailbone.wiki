@@ -7,11 +7,11 @@ TODO
 ```javascript
 bgShell: {
       websocket: {
-        cmd: 'python ./tailbone/tailbone/mesh/websocket.py -p 9001 > /dev/null 2>&1',
+        cmd: 'python ./tailbone/tailbone/mesh/websocket.py > /dev/null 2>&1',
         bg: true
       },
       tailbone: {
-        cmd: 'dev_appserver.py --port 8080 tailbone/ 2>&1 |egrep "^(WARNING|ERROR|CRITICAL)"',
+        cmd: 'dev_appserver.py tailbone/ 2>&1 |egrep "^(WARNING|ERROR|CRITICAL)"',
         bg: true
       },
       tailboneWaitHack: {
