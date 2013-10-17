@@ -7,7 +7,7 @@ TODO
 ```javascript
 bgShell: {
       websocket: {
-        cmd: 'python ./tailbone/tailbone/mesh/websocket.py > /dev/null 2>&1',
+        cmd: 'node ./tailbone/tailbone/mesh/websocket.js > /dev/null 2>&1',
         bg: true
       },
       tailbone: {
